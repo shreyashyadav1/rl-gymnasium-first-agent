@@ -1,0 +1,9 @@
+# Versions the notebook was run with (Python 3.13)
+gymnasium[classic-control]==1.4.0   # classic-control adds pygame-ce, used only to draw CartPole frames
+numpy==2.5.5
+matplotlib==3.11.2
+
+# Only needed to run the notebook from the command line
+nbconvert==7.17.2
+nbclient==0.11.0
+ipykernel==7.4.0
